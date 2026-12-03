@@ -1,0 +1,1 @@
+# kullanıcı|oyunNo|alışZamanı|ödenen|oynamaDk|kurulu

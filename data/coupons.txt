@@ -1,0 +1,4 @@
+# kod|bitiş|limit|kullanılan|yüzde
+PAYPLAY10|2027-12-31|1000|0|10
+FLASH30|2027-03-31|5|0|30
+YAZ2026|2026-08-31|200|0|20

@@ -1,0 +1,2 @@
+# tür|no|kullanıcıAdı|şifre|eposta|bakiye|premiumBitiş|yanlışŞifre
+ADMIN|1|admin|admin123|admin@payplay.com|0|-|0

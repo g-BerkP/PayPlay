@@ -1,0 +1,19 @@
+# no|ad|tür|fiyat|çıkış|geliştirici|yaş|puan|boyutMB|platformlar|indirim|erkenErişim
+1|The Witcher 3: Wild Hunt|RPG|499.0|2015-05-19|CD PROJEKT RED|18|9.3|51200|PC,PlayStation,Xbox,Switch|70|false
+2|Minecraft|SANDBOX|899.0|2011-11-18|Mojang Studios|7|8.9|1024|PC,PlayStation,Xbox,Switch,Mac,Mobil|0|false
+3|Elden Ring|ACTION|1299.0|2022-02-25|FromSoftware|16|9.5|61440|PC,PlayStation,Xbox|0|false
+4|Stardew Valley|SIMULATION|249.0|2016-02-26|ConcernedApe|7|9.0|500|PC,PlayStation,Xbox,Switch,Mac,Mobil|0|false
+5|Hollow Knight|PLATFORM|249.0|2017-02-24|Team Cherry|7|9.1|9216|PC,PlayStation,Xbox,Switch,Mac|0|false
+6|Cyberpunk 2077|RPG|1199.0|2020-12-10|CD PROJEKT RED|18|8.6|71680|PC,PlayStation,Xbox,Mac|50|false
+7|Red Dead Redemption 2|ADVENTURE|1599.0|2019-12-05|Rockstar Games|18|9.7|153600|PC,PlayStation,Xbox|0|false
+8|Hades|ROGUELIKE|499.0|2020-09-17|Supergiant Games|12|9.3|15360|PC,PlayStation,Xbox,Switch,Mac|0|false
+9|Baldur's Gate 3|RPG|1299.0|2023-08-03|Larian Studios|18|9.6|153600|PC,PlayStation,Xbox,Mac|0|false
+10|Terraria|SANDBOX|199.0|2011-05-16|Re-Logic|12|9.2|200|PC,PlayStation,Xbox,Switch,Mac,Mobil|0|false
+11|Forza Horizon 5|RACING|1499.0|2021-11-09|Playground Games|3|9.1|112640|PC,Xbox,PlayStation|0|false
+12|Celeste|PLATFORM|399.0|2018-01-25|Maddy Makes Games|7|9.1|1229|PC,PlayStation,Xbox,Switch,Mac|0|false
+13|Sid Meier's Civilization VI|STRATEGY|1099.0|2016-10-21|Firaxis Games|12|8.8|23552|PC,PlayStation,Xbox,Switch,Mac|75|false
+14|EA SPORTS FC 25|SPORTS|1899.0|2024-09-27|EA Vancouver|3|6.5|102400|PC,PlayStation,Xbox,Switch|60|false
+15|Hogwarts Legacy|ADVENTURE|1599.0|2023-02-10|Avalanche Software|12|8.4|87040|PC,PlayStation,Xbox,Switch|0|false
+16|Black Myth: Wukong|ACTION|1999.0|2024-08-20|Game Science|16|8.8|133120|PC,PlayStation|0|false
+17|Project Zomboid|SIMULATION|399.0|2013-11-08|The Indie Stone|18|8.7|5120|PC,Mac|0|true
+18|Hollow Knight: Silksong|PLATFORM|399.0|2025-09-04|Team Cherry|12|9.0|7168|PC,PlayStation,Xbox,Switch,Mac|0|false
