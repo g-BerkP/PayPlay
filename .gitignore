@@ -1,0 +1,12 @@
+# Derleme çıktıları
+target/
+out/
+*.class
+
+# IntelliJ dosyaları (sadece çalıştırma ayarları paylaşılır)
+.idea/*
+!.idea/runConfigurations/
+*.iml
+
+# macOS
+.DS_Store
