@@ -64,6 +64,7 @@ public class AdminService {
                 }
             }
             store.getCatalog().remove(gameId);
+            store.getReviews().remove(gameId); // aynı numarayı alan yeni oyuna eski yorumlar geçmesin
             for (Customer customer : getCustomers()) {
                 customer.getWishlist().remove(game);
             }

@@ -37,7 +37,7 @@ public class ListUtils {
 
     // Ürünlerin toplam satış fiyatı. "? extends Product": Game ya da DigitalGame listesi de verilebilir (wildcard).
     // getFinalPrice her alt sınıfta kendi hâliyle çalışır (dinamik bağlama).
-    public static double sumPrices(Collection<? extends Product> products) {
+    public static double sumPrices(List<? extends Product> products) {
         double total = 0;
         for (Product product : products) {
             total += product.getFinalPrice();

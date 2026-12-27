@@ -65,6 +65,9 @@ public class InputHelper {
         do {
             String text = readText(message + " (E/H): ").toUpperCase();
             answer = text.isEmpty() ? ' ' : text.charAt(0);
+            if (answer != 'E' && answer != 'H') {
+                System.out.println("Hatalı giriş! E ya da H yazın.");
+            }
         } while (answer != 'E' && answer != 'H');
         return answer == 'E';
     }

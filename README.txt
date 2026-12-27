@@ -2,6 +2,9 @@ PayPlay - Dijital Oyun Satış Platformu
 BMT-209 Nesne Yönelimli Programlama Dönem Projesi (2026-2027 Güz)
 =====================================================================
 
+Sunum videosu (YouTube, liste dışı): (teslim paketindeki README dosyasında)
+GitHub deposu: https://github.com/g-BerkP/PayPlay
+
 1) GEREKENLER
 - Java: JDK 21 veya üstü. Proje JDK 27 ile yazıldı, Java 21 hedefiyle derleniyor.
 - IntelliJ IDEA. Maven, IntelliJ'in içinde hazır geliyor.
@@ -17,15 +20,20 @@ BMT-209 Nesne Yönelimli Programlama Dönem Projesi (2026-2027 Güz)
 4. Sağ üstteki çalıştırma listesinden seçip Run'a basın:
      PayPlay            -> JavaFX penceresi açılır (normal kullanım)
      PayPlay (Konsol)   -> konsol menüsü açılır (Scanner ile, müşteri işlemleri)
+   Listede bu ayarlar yoksa PayPlayApp sınıfını açıp main metodunun yanındaki
+   yeşil oka basın. Konsol için Run > Edit Configurations > Program arguments
+   kutusuna konsol yazın.
    Bu ayarlarda çalışma klasörü proje klasörüdür. Veriler data/ klasöründe.
 
 Ana sınıf: com.payplay.app.PayPlayApp
 - Parametresiz çalışınca JavaFX açılır.
 - "konsol" parametresiyle çalışınca konsol menüsü açılır.
 
-3) KOMUT SATIRINDAN ÇALIŞTIRMA (Maven kuruluysa)
-  mvn javafx:run             -> JavaFX uygulaması
-  Konsol menüsü için IntelliJ'deki "PayPlay (Konsol)" ayarını kullanın.
+3) KOMUT SATIRINDAN DERLEME VE ÇALIŞTIRMA (Maven kuruluysa)
+Komutları pom.xml'in olduğu klasörde yazın. data klasörü de orada olmalı.
+  mvn compile                             -> derleme
+  mvn javafx:run                          -> JavaFX uygulaması
+  mvn javafx:run -Djavafx.args=konsol     -> konsol menüsü
 
 4) KULLANIM
 - İlk açılışta hazır müşteri hesabı yok. Giriş ekranındaki "Kayıt Ol" sekmesinden
@@ -61,8 +69,8 @@ Ana sınıf: com.payplay.app.PayPlayApp
 - Her satır bir kayıt, alanlar | ile ayrılır. # ile başlayan satırlar açıklamadır.
 - Program açılınca bu dosyalar okunur. Her işlemden sonra, dakikada bir
   (otomatik kayıt thread'i) ve program kapanırken tekrar yazılır.
-- Verileri ilk hâline döndürmek için program kapalıyken data klasörünü
-  GitHub'daki hâline geri alın:  git checkout -- data
+- Verileri ilk hâline döndürmek için programı kapatın ve data klasörünü teslim
+  zip'inden yeniden çıkarın. Projeyi GitHub'dan indirdiyseniz:  git checkout -- data
 - Oyun listesindeki oyunlar gerçek oyunlardır. Fiyatlar örnek amaçlıdır.
 
 6) POSTGRESQL (BONUS, İSTEĞE BAĞLI)
@@ -73,7 +81,7 @@ Ana sınıf: com.payplay.app.PayPlayApp
     CREATE DATABASE payplay OWNER payplay;
 - Tablolar (games, sales) program açılırken otomatik oluşturulur. Oyunlar ve
   satışlar her kayıtta veritabanına da yazılır.
-- Yönetici ekranı > Raporlar > "PostgreSQL raporu" düğmesi en çok satan oyunları
+- Yönetici ekranı > Raporlar > "PostgreSQL raporu (JOIN + GROUP BY)" düğmesi en çok satan oyunları
   SQL (JOIN, GROUP BY) ile gösterir.
 - Veritabanı yoksa program sadece dosyalarla çalışır.
 

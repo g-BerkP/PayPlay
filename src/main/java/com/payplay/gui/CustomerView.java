@@ -265,8 +265,8 @@ public class CustomerView {
             FxHelper.error("Önce bir oyun seçin.");
             return;
         }
-        if (item.isInstalled()) {
-            FxHelper.info("Oyun zaten kurulu.");
+        if (item.isInstalled() || bar.getProgress() > 0 && bar.getProgress() < 1) { // ikinci tıklama yeni thread açmasın
+            FxHelper.info(item.isInstalled() ? "Oyun zaten kurulu." : "Önce süren indirmenin bitmesini bekleyin.");
             return;
         }
         DownloadThread thread = new DownloadThread(item, percent -> Platform.runLater(() -> {
@@ -277,6 +277,7 @@ public class CustomerView {
                 FxHelper.info(item.getGame().getName() + " kuruldu: " + item.getGame().getInstallFolder());
             }
         }));
+        bar.setProgress(0.01);
         thread.start();
     }
 
@@ -401,7 +402,7 @@ public class CustomerView {
         refreshGames();
         libraryTable.getItems().setAll(customer.getLibrary());
         wishlistView.getItems().setAll(customer.getWishlist());
-        wishlistTotal.setText("Toplam: " + PriceUtils.format(ListUtils.sumPrices(customer.getWishlist())));
+        wishlistTotal.setText("Toplam: " + PriceUtils.format(ListUtils.sumPrices(List.copyOf(customer.getWishlist()))));
         accountLabel.setText(customer + "\nİndirim oranınız: %" + Math.round(customer.getDiscountRate() * 100));
     }
 }

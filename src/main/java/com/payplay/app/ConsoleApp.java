@@ -289,7 +289,7 @@ public class ConsoleApp {
         for (Game game : customer.getWishlist()) {
             System.out.println(game);
         }
-        System.out.println("Toplam: " + PriceUtils.format(ListUtils.sumPrices(customer.getWishlist())));
+        System.out.println("Toplam: " + PriceUtils.format(ListUtils.sumPrices(List.copyOf(customer.getWishlist()))));
         int action = input.readInt("1) Ekle  2) Çıkar  0) Geri: ", 0, 2);
         if (action == 0) {
             return;

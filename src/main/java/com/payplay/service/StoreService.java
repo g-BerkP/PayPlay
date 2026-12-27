@@ -134,7 +134,7 @@ public class StoreService {
 
     // Kredi kartıyla bakiye yükler. Karttan çekilen tutarı (komisyon dahil) döndürür.
     public double topUp(Customer customer, Payable card, double amount) throws PayPlayException {
-        if (amount < 10 || amount > 5000) {
+        if (!(amount >= 10 && amount <= 5000)) { // "NaN" yazılırsa da reddedilir
             throw new PayPlayException("Tek seferde 10 - 5000 TL yüklenebilir.");
         }
         if (customer.getBalance() + amount > Customer.MAX_BALANCE) {
